@@ -2,28 +2,28 @@
 class Mymule < Formula
   desc "Client for the eMule networks (eD2K and Kad) with a web interface"
   homepage "https://github.com/i234dev/MyMule"
-  version "1.3.11"
+  version "1.3.12"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/i234dev/MyMule/releases/download/v1.3.11/mymule-v1.3.11-darwin-arm64.tar.gz"
-      sha256 "e4e4d2ea01071cf2f777130e8f20555e8b3b5bf322f5f3e31b685146a67fa5bc"
+      url "https://github.com/i234dev/MyMule/releases/download/v1.3.12/mymule-v1.3.12-darwin-arm64.tar.gz"
+      sha256 "1c6e188ed76c4bb80dc668c79665af4deb169006c213d071f5110caca5e40487"
     end
     on_intel do
-      url "https://github.com/i234dev/MyMule/releases/download/v1.3.11/mymule-v1.3.11-darwin-amd64.tar.gz"
-      sha256 "2c352d7418afcb17f75f0f7381577bc4f19859f7d54a03ddc875ea87a89b2706"
+      url "https://github.com/i234dev/MyMule/releases/download/v1.3.12/mymule-v1.3.12-darwin-amd64.tar.gz"
+      sha256 "388b3d61c2e3cdd35d07fd40fbfd41d19216dfc0f606c875e00950aafa5dc57b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/i234dev/MyMule/releases/download/v1.3.11/mymule-v1.3.11-linux-arm64.tar.gz"
-      sha256 "add4dbdbae4c1bf23d603b191785bce012fba03def1c0701f8a0ba049f413f04"
+      url "https://github.com/i234dev/MyMule/releases/download/v1.3.12/mymule-v1.3.12-linux-arm64.tar.gz"
+      sha256 "f5da2c56228003e03291e8e052a9f605669d418784fa941b64d57a5139c73cfd"
     end
     on_intel do
-      url "https://github.com/i234dev/MyMule/releases/download/v1.3.11/mymule-v1.3.11-linux-amd64.tar.gz"
-      sha256 "e0c1357a1023cf6ecd391eeab816dd9186e3d0e07701e1915b59a7efada4508a"
+      url "https://github.com/i234dev/MyMule/releases/download/v1.3.12/mymule-v1.3.12-linux-amd64.tar.gz"
+      sha256 "1bb81086214b8d666c17b396f354f801b2e64a7e6cb6f7225541f5a9abb36c71"
     end
   end
 
